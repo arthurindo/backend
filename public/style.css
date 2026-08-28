@@ -223,10 +223,31 @@ font-size: 0.875rem;
 
 }
 
+header, .form-section, .actions, .list-section h2{
+    display: none !important;
+}
+main{
+    display: block;
+    padding: 0;
+    grid-template-columns: 1fr;
+}
+.list-section{
+    padding: 0;
+}
+table{
+    page-break-inside: auto;
+    width: 100%;
+}
 
-
-
-
+th, td{
+padding: 12px;
+font-size: 14px;
+border: 1px solid #000;
+}
+tr{
+    page-break-inside: avoid;
+    page-break-after: auto;
+}
 
 
 
