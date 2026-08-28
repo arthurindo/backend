@@ -197,3 +197,37 @@ font-size: 0.875rem;
 .btn-delete:hover{
     background-color: var(--danger-hover);
 }
+
+
+@media print{
+@page{
+    size:A4 landspace;
+    margin:0.5cm;
+}
+
+
+
+
+.body{
+    background-color: white;
+    padding: 0;
+    margim:0;
+    width: 100%;
+}
+.conteiner{
+    box-shadow: none;
+    max-width: 100%;
+    width: 100%;
+    margin:0;
+    border-radius: 0;
+
+}
+
+
+
+
+
+
+
+
+}
