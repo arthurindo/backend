@@ -127,3 +127,42 @@ button{
 .btn-save:hover{
     background-color: var(--primary-hover);
 }
+
+.btn-cancel{
+    background-color: var(--border-color);
+    color: var(--text-main);
+
+}
+.btn-cancel:hover{
+    background-color: #d1d5db;
+}
+
+.table-conteiner{
+    overflow-x:auto ;
+
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th{
+    background-color: #f9fafb;
+    font-weight: 600;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    text-transform: 0.05rem;
+    letter-spacing: 0.05rem;
+
+}
+tbody tr {
+    transition: background-color 0.2s;
+}
+tbody tr:hover{
+    background-color: #f9fafb;
+}
